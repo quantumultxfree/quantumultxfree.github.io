@@ -406,24 +406,14 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
     </div>
 <h4>FAQ</h4>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>Sing-box 如何实现流量精细分流？</h5></div>
+    <div class="panel-body">
+        通过定义 routing 规则和策略组，Sing-box 可以根据域名、IP、端口或协议类型精细分流流量。例如视频走高速节点，网页走备用节点，实现流量优化和网络加速。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>Trojan 的伪装域名有什么要求？</h5></div>
     <div class="panel-body">
         Trojan 的伪装域名必须是可以通过 HTTPS 正常访问的真实网站，并且 SSL 证书有效。伪装域名用于与服务器证书匹配，使得流量在外观上完全与正常 HTTPS 请求一致。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray 策略组如何根据延迟自动切换节点？</h5></div>
-    <div class="panel-body">
-        策略组会根据节点延迟和丢包率选择最佳节点。结合路由规则，可保证国内流量直连、海外流量走最优节点，提高访问速度和连接稳定性，优化整体网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 手动节点选择有什么好处？</h5></div>
-    <div class="panel-body">
-        手动选择节点可以让用户根据网络延迟和需求选择最优节点。适合节点不稳定或特定访问需求，灵活调整流量走向，提高访问速度和网络体验。<hr />    </div>
-</div>
-<div class="panel panel-default">
-    <div class="panel-heading"><h5>V2Ray QUIC 模式适合哪些网络环境？</h5></div>
-    <div class="panel-body">
-        QUIC 基于 UDP 协议，支持多路复用和零握手，适合高丢包和不稳定网络环境。可提升视频、游戏和即时通讯流量的稳定性和访问速度，提高网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>Nekobox 可以与其他代理客户端共存吗？</h5></div>
@@ -431,14 +421,14 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
         可以。Nekobox 与 Shadowsocks、Clash 等客户端互不干扰，可以同时运行。用户可通过策略组或分流规则选择使用节点，实现灵活的网络管理。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Netch 全局代理与规则代理的区别是什么？</h5></div>
+    <div class="panel-heading"><h5>Potatso Lite 手动节点选择有什么好处？</h5></div>
     <div class="panel-body">
-        全局代理会将所有流量通过节点转发，适合游戏或全局科学上网；规则代理只针对指定应用或 IP 走节点，优化带宽利用和网络效率，根据不同需求选择使用模式。<hr />    </div>
+        手动选择节点可以让用户根据网络延迟和需求选择最优节点。适合节点不稳定或特定访问需求，灵活调整流量走向，提高访问速度和网络体验。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Sing-box 如何实现流量精细分流？</h5></div>
+    <div class="panel-heading"><h5>Potatso Lite 是否支持订阅更新？</h5></div>
     <div class="panel-body">
-        通过定义 routing 规则和策略组，Sing-box 可以根据域名、IP、端口或协议类型精细分流流量。例如视频走高速节点，网页走备用节点，实现流量优化和网络加速。<hr />    </div>
+        Potatso Lite 支持通过订阅链接更新节点。用户在设置中输入 URL 后，应用会定期拉取最新配置文件，实现自动更新节点信息。这让日常使用更加便捷和稳定。<hr />    </div>
 </div>
 <div class="panel panel-default">
     <div class="panel-heading"><h5>SSR 协议和混淆选择如何影响稳定性？</h5></div>
@@ -446,14 +436,24 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
         根据网络封锁情况选择合适协议和混淆方式，如 tls1.2_ticket_auth 模拟 HTTPS 流量。合理组合可提升抗封锁能力和连接稳定性，确保节点长期可用，优化网络访问。<hr />    </div>
 </div>
 <div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray QUIC 模式适合哪些网络环境？</h5></div>
+    <div class="panel-body">
+        QUIC 基于 UDP 协议，支持多路复用和零握手，适合高丢包和不稳定网络环境。可提升视频、游戏和即时通讯流量的稳定性和访问速度，提高网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
+    <div class="panel-heading"><h5>V2Ray 策略组如何根据延迟自动切换节点？</h5></div>
+    <div class="panel-body">
+        策略组会根据节点延迟和丢包率选择最佳节点。结合路由规则，可保证国内流量直连、海外流量走最优节点，提高访问速度和连接稳定性，优化整体网络体验。<hr />    </div>
+</div>
+<div class="panel panel-default">
     <div class="panel-heading"><h5>WinXray 的本地 PAC 模式与全局模式有什么区别？</h5></div>
     <div class="panel-body">
         PAC 模式通过规则文件自动判定哪些域名走代理，能兼顾速度与便利；全局模式则所有流量都通过代理，适合调试或访问被完全屏蔽的网络。两者可在界面一键切换，根据需求灵活选择。<hr />    </div>
 </div>
 <div class="panel panel-default">
-    <div class="panel-heading"><h5>Potatso Lite 是否支持订阅更新？</h5></div>
+    <div class="panel-heading"><h5>Netch 全局代理与规则代理的区别是什么？</h5></div>
     <div class="panel-body">
-        Potatso Lite 支持通过订阅链接更新节点。用户在设置中输入 URL 后，应用会定期拉取最新配置文件，实现自动更新节点信息。这让日常使用更加便捷和稳定。    </div>
+        全局代理会将所有流量通过节点转发，适合游戏或全局科学上网；规则代理只针对指定应用或 IP 走节点，优化带宽利用和网络效率，根据不同需求选择使用模式。    </div>
 </div>
 <div class="panel panel-default mt-5">
     <div class="panel-heading">
@@ -501,16 +501,16 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
-                        <li class="py-2"><a href="/free-nodes/2026-10-20-today-quantumult-x-node.htm" title="10月20日→19.9M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月20日→19.9M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-github-2026-10-15.htm" title="10月15日→21.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月15日→21.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-12-quantumult-x-node.htm" title="9月12日→20.3M/S|2025年最新免费节点QuantumultX Free订阅链接地址">9月12日→20.3M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-10-22-quantumult-x-node.htm" title="10月22日→21.6M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月22日→21.6M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-6-quantumult-x-node.htm" title="9月6日→21.1M/S|2025年最新免费节点QuantumultX Free订阅链接地址">9月6日→21.1M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/2026-9-22-free-subscribe-node.htm" title="9月22日→18.4M/S|2025年最新免费节点QuantumultX Free订阅链接地址">9月22日→18.4M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/latest-quantumult-x-node-2026-10-23.htm" title="10月23日→22.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月23日→22.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-windows-2026-10-11.htm" title="10月11日→20.2M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月11日→20.2M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
-                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-github-2026-10-25.htm" title="10月25日→21.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月25日→21.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-20-quantumult-x-github.htm" title="9月20日→19.3M/S|2025年最新免费节点QuantumultX Free订阅链接地址">9月20日→19.3M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-16-today-quantumult-x-node.htm" title="10月16日→22.7M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月16日→22.7M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/free-node-subscribe-links-2026-10-31.htm" title="10月31日→18.1M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月31日→18.1M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-4-free-subscribe-node.htm" title="9月4日→19.7M/S|2025年最新免费节点QuantumultX Free订阅链接地址">9月4日→19.7M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
                         <li class="py-2"><a href="/free-nodes/node-share-links-2026-10-1.htm" title="10月1日→18.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月1日→18.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-18-node-share.htm" title="10月18日→22.1M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月18日→22.1M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-9-18-free-node-subscribe.htm" title="9月18日→20.5M/S|2025年最新免费节点QuantumultX Free订阅链接地址">9月18日→20.5M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/quantumult-x-node-github-2026-10-15.htm" title="10月15日→21.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月15日→21.8M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-26-quantumult-x-github.htm" title="10月26日→20.2M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月26日→20.2M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
+                        <li class="py-2"><a href="/free-nodes/2026-10-2-quantumult-x-node.htm" title="10月2日→19.5M/S|2025年最新免费节点QuantumultX Free订阅链接地址">10月2日→19.5M/S|2025年最新免费节点QuantumultX Free订阅链接地址</a><hr /></li>
                     </ul>
     </div>
 </div>
@@ -521,6 +521,9 @@ A：在部分网络环境下确实会减少握手时间、提升速度，但这�
     </div>
     <div class="panel-body">
         <ul class="p-0 x-0" style="list-style: none;margin: 0;padding: 0;">
+                        <li class="py-2">
+                <h4><span class="badge" style="float: right;">7</span> <a href="/date/2026-11/" title="2026-11 归档">2026-11</a></h4>
+            </li>
                         <li class="py-2">
                 <h4><span class="badge" style="float: right;">30</span> <a href="/date/2026-10/" title="2026-10 归档">2026-10</a></h4>
             </li>
